@@ -1,0 +1,32 @@
+{
+  "workflow_created": true,
+  "agents_created": [
+    {
+      "name": "Knowledge Base Agent",
+      "agent_id": "696f60f83bd35d7a6606bb4a",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "696f60e742263af0ef9d29fc",
+      "rag_name": "companydocskbru1x",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "status": "completed"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "Company Docs KB",
+      "rag_id": "696f60e742263af0ef9d29fc",
+      "rag_name": "companydocskbru1x",
+      "description": "Knowledge base for HR policies, procedures, guidelines, and company documentation"
+    }
+  ],
+  "total_agents": 1,
+  "completed_agents": 1,
+  "response_schemas_saved": [
+    "knowledge_base_agent_response.json"
+  ],
+  "last_updated": "2026-01-20T00:00:00Z"
+}

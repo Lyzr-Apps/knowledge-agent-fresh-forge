@@ -1,0 +1,31 @@
+{
+  "agent_name": "Knowledge Base Agent",
+  "agent_id": "696f60f83bd35d7a6606bb4a",
+  "test_message": "What is the company vacation policy for employees with 3 or more years of service?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-01-20T11:04:10.399329",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "Based on the information available, employees with 3 or more years of service are eligible for an enhanced vacation policy compared to newer employees. However, specific details such as the exact number of vacation days, accrual rates, or any additional benefits for employees at this tenure were not explicitly provided in the search results. For complete information and to ensure accuracy, please consult the official company policy document or HR portal.",
+      "sources": [],
+      "summary": "Employees with 3+ years of service receive increased vacation eligibility, but refer to the official policy for specific details.",
+      "steps": [],
+      "comparison": {},
+      "follow_up_suggestions": [
+        "What is the vacation accrual rate for 3+ year employees?",
+        "How do I submit a vacation request?",
+        "Are there different vacation benefits for managers?",
+        "What is the carry-over policy for unused vacation days?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Base Agent",
+      "timestamp": "2024-06-13T05:08:02Z",
+      "documents_searched": 5
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"Based on the information available, employees with 3 or more years of service are eligible for an enhanced vacation policy compared to newer employees. However, specific details such as the exact number of vacation days, accrual rates, or any additional benefits for employees at this tenure were not explicitly provided in the search results. For complete information and to ensure accuracy, please consult the official company policy document or HR portal.\",\n    \"sources\": [],\n    \"summary\": \"Employees with 3+ years of service receive increased vacation eligibility, but refer to the official policy for specific details.\",\n    \"steps\": [],\n    \"comparison\": {},\n    \"follow_up_suggestions\": [\n      \"What is the vacation accrual rate for 3+ year employees?\",\n      \"How do I submit a vacation request?\",\n      \"Are there different vacation benefits for managers?\",\n      \"What is the carry-over policy for unused vacation days?\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Base Agent\",\n    \"timestamp\": \"2024-06-13T05:08:02Z\",\n    \"documents_searched\": 5\n  }\n}\n"
+}

@@ -1,0 +1,69 @@
+{
+  "agent_name": "Knowledge Base Agent",
+  "agent_id": "696f60f83bd35d7a6606bb4a",
+  "agent_purpose": "assistant",
+  "description": "HR knowledge base agent that answers employee questions about company policies, provides summaries, comparisons, and step-by-step guidance with source citations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "summary": "string",
+      "steps": [
+        "any"
+      ],
+      "comparison": {},
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "documents_searched": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "Here's a sample response provided in the required JSON structure. Please let me know if you have a specific HR policy, procedure, or company guideline you would like information about.",
+      "sources": [],
+      "summary": "This is a demonstration of the response format used for company documentation inquiries.",
+      "steps": [],
+      "comparison": {},
+      "follow_up_suggestions": [
+        "How do I apply for leave?",
+        "Where can I find the remote work policy?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Base Agent",
+      "timestamp": "2024-06-10T16:32:00Z",
+      "documents_searched": 0
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-20T11:04:26.300932",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "Here's a sample response provided in the required JSON structure. Please let me know if you have a specific HR policy, procedure, or company guideline you would like information about.",
+      "sources": [],
+      "summary": "This is a demonstration of the response format used for company documentation inquiries.",
+      "steps": [],
+      "comparison": {},
+      "follow_up_suggestions": [
+        "How do I apply for leave?",
+        "Where can I find the remote work policy?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Base Agent",
+      "timestamp": "2024-06-10T16:32:00Z",
+      "documents_searched": 0
+    }
+  }
+}
